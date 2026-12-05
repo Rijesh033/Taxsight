@@ -1,0 +1,570 @@
+[
+  {
+    "id": "KKH-AGT-402",
+    "ownerName": "S. Murugan",
+    "ownerNameTa": "எஸ். முருகன்",
+    "doorNo": "14/2B",
+    "street": "Main Road, Agasteeswaram",
+    "panchayat": "Agasteeswaram",
+    "panchayatTa": "அகஸ்தீஸ்வரம்",
+    "block": "Agasteeswaram",
+    "ward": "Ward 3",
+    "registeredSqft": 500,
+    "actualSqft": 1500,
+    "registeredFloors": 1,
+    "actualFloors": 3,
+    "registeredType": "Residential",
+    "detectedType": "Commercial",
+    "currentTax": 2000,
+    "recalculatedTax": 18000,
+    "taxDue": 16000,
+    "penaltyArrears": 2400,
+    "totalDemandAmount": 18400,
+    "anomalyCategory": "Floor Expansion",
+    "anomalyType": "Vertical Expansion & Commercial",
+    "ocrText": "Murugan Supermarket & Cold Storage",
+    "ocrConfidence": 96,
+    "ocrDetections": [
+      {
+        "text": "MURUGAN SUPERMARKET & COLD STORAGE",
+        "confidence": 96,
+        "category": "Retail Commercial",
+        "bbox": { "x": 14, "y": 24, "width": 72, "height": 18 }
+      },
+      {
+        "text": "GROCERIES • DAIRY • ICE CREAM",
+        "confidence": 91,
+        "category": "Signage Subtext",
+        "bbox": { "x": 22, "y": 46, "width": 56, "height": 10 }
+      }
+    ],
+    "lat": 8.0883,
+    "lng": 77.5385,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.53835, 8.08822],
+          [77.53852, 8.08822],
+          [77.53852, 8.08836],
+          [77.53835, 8.08836],
+          [77.53835, 8.08822]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.53833, 8.08820],
+          [77.53868, 8.08820],
+          [77.53868, 8.08844],
+          [77.53833, 8.08844],
+          [77.53833, 8.08820]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-AGT-402.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-AGT-402.svg",
+    "streetViewImg": "/assets/street-KKH-AGT-402.svg",
+    "status": "Pending Approval",
+    "phone": "+91 98765 43210",
+    "detectedAt": "2026-12-03",
+    "aiConfidence": 97,
+    "notes": "Single-floor Mangalore tile roof in 2020 expanded to G+2 RCC commercial building with ground-floor supermarket."
+  },
+  {
+    "id": "KKH-SUC-118",
+    "ownerName": "K. Meenakshi Sundaram",
+    "ownerNameTa": "கே. மீனாட்சி சுந்தரம்",
+    "doorNo": "8/19",
+    "street": "Car Street, Suchindram",
+    "panchayat": "Suchindram",
+    "panchayatTa": "சுசீந்திரம்",
+    "block": "Suchindram",
+    "ward": "Ward 5",
+    "registeredSqft": 850,
+    "actualSqft": 850,
+    "registeredFloors": 1,
+    "actualFloors": 1,
+    "registeredType": "Residential",
+    "detectedType": "Commercial",
+    "currentTax": 3400,
+    "recalculatedTax": 10200,
+    "taxDue": 6800,
+    "penaltyArrears": 1020,
+    "totalDemandAmount": 7820,
+    "anomalyCategory": "Commercial Misclassification",
+    "anomalyType": "Commercial Conversion (Pharmacy)",
+    "ocrText": "Kanniya Medicals & General Store",
+    "ocrConfidence": 94,
+    "ocrDetections": [
+      {
+        "text": "KANNIYA MEDICALS & GENERAL STORE",
+        "confidence": 94,
+        "category": "Medical / Pharmacy",
+        "bbox": { "x": 12, "y": 22, "width": 76, "height": 18 }
+      },
+      {
+        "text": "24 HRS PHARMACY • DRUG LIC. 4412",
+        "confidence": 89,
+        "category": "License Banner",
+        "bbox": { "x": 20, "y": 44, "width": 60, "height": 11 }
+      }
+    ],
+    "lat": 8.1554,
+    "lng": 77.4632,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.46308, 8.15532],
+          [77.46331, 8.15532],
+          [77.46331, 8.15548],
+          [77.46308, 8.15548],
+          [77.46308, 8.15532]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.46307, 8.15531],
+          [77.46333, 8.15531],
+          [77.46333, 8.15550],
+          [77.46307, 8.15550],
+          [77.46307, 8.15531]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-SUC-118.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-SUC-118.svg",
+    "streetViewImg": "/assets/street-KKH-SUC-118.svg",
+    "status": "Pending Approval",
+    "phone": "+91 94431 28904",
+    "detectedAt": "2026-12-03",
+    "aiConfidence": 94,
+    "notes": "Footprint unchanged, but street-view OCR detected active commercial medical storefront paying residential tariff."
+  },
+  {
+    "id": "KKH-RAJ-209",
+    "ownerName": "M. Selvakumar",
+    "ownerNameTa": "எம். செல்வகுமார்",
+    "doorNo": "22/4A",
+    "street": "Beach Road, Rajakkamangalam",
+    "panchayat": "Rajakkamangalam",
+    "panchayatTa": "ராஜாக்கமங்கலம்",
+    "block": "Rajakkamangalam",
+    "ward": "Ward 2",
+    "registeredSqft": 650,
+    "actualSqft": 1400,
+    "registeredFloors": 1,
+    "actualFloors": 2,
+    "registeredType": "Residential",
+    "detectedType": "Commercial",
+    "currentTax": 2600,
+    "recalculatedTax": 16800,
+    "taxDue": 14200,
+    "penaltyArrears": 2130,
+    "totalDemandAmount": 16330,
+    "anomalyCategory": "Commercial Misclassification",
+    "anomalyType": "Wholesale Shop + Rear Extension",
+    "ocrText": "SMS Traders - Wholesale Shop",
+    "ocrConfidence": 96,
+    "ocrDetections": [
+      {
+        "text": "SMS TRADERS - WHOLESALE SHOP",
+        "confidence": 96,
+        "category": "Wholesale Commerce",
+        "bbox": { "x": 15, "y": 23, "width": 70, "height": 18 }
+      },
+      {
+        "text": "RICE • OIL • COIR SUPPLIES",
+        "confidence": 92,
+        "category": "Storefront Subtext",
+        "bbox": { "x": 24, "y": 44, "width": 52, "height": 10 }
+      }
+    ],
+    "lat": 8.1218,
+    "lng": 77.3812,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.38106, 8.12171],
+          [77.38125, 8.12171],
+          [77.38125, 8.12187],
+          [77.38106, 8.12187],
+          [77.38106, 8.12171]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.38104, 8.12169],
+          [77.38139, 8.12169],
+          [77.38139, 8.12194],
+          [77.38104, 8.12194],
+          [77.38104, 8.12169]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-RAJ-209.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-RAJ-209.svg",
+    "streetViewImg": "/assets/street-KKH-RAJ-209.svg",
+    "status": "Pending Approval",
+    "phone": "+91 98421 77651",
+    "detectedAt": "2026-12-03",
+    "aiConfidence": 96,
+    "notes": "Rear godown shed and upper office floor added alongside ground-floor wholesale trading store."
+  },
+  {
+    "id": "KKH-THO-074",
+    "ownerName": "R. Padmavathi",
+    "ownerNameTa": "ஆர். பத்மாவதி",
+    "doorNo": "5/88",
+    "street": "Flower Market Road, Thovalai",
+    "panchayat": "Thovalai",
+    "panchayatTa": "தோவாளை",
+    "block": "Thovalai",
+    "ward": "Ward 1",
+    "registeredSqft": 700,
+    "actualSqft": 1750,
+    "registeredFloors": 1,
+    "actualFloors": 3,
+    "registeredType": "Residential",
+    "detectedType": "Residential",
+    "currentTax": 2800,
+    "recalculatedTax": 7000,
+    "taxDue": 4200,
+    "penaltyArrears": 630,
+    "totalDemandAmount": 4830,
+    "anomalyCategory": "Floor Expansion",
+    "anomalyType": "2-Floor Vertical Addition",
+    "ocrText": "No Commercial Signboard (Multi-Unit)",
+    "ocrConfidence": 88,
+    "ocrDetections": [
+      {
+        "text": "RESIDENTIAL APARTMENT PORTION (3 FLOORS)",
+        "confidence": 88,
+        "category": "Multi-Floor Facade",
+        "bbox": { "x": 18, "y": 28, "width": 64, "height": 15 }
+      }
+    ],
+    "lat": 8.2284,
+    "lng": 77.5089,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.50875, 8.22831],
+          [77.50895, 8.22831],
+          [77.50895, 8.22847],
+          [77.50875, 8.22847],
+          [77.50875, 8.22831]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.50873, 8.22829],
+          [77.50908, 8.22829],
+          [77.50908, 8.22854],
+          [77.50873, 8.22854],
+          [77.50873, 8.22829]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-THO-074.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-THO-074.svg",
+    "streetViewImg": "/assets/street-KKH-THO-074.svg",
+    "status": "Pending Approval",
+    "phone": "+91 97892 10432",
+    "detectedAt": "2026-12-02",
+    "aiConfidence": 93,
+    "notes": "Shadow height + terrace footprint analysis shows 2 additional residential rental floors constructed post-2021."
+  },
+  {
+    "id": "KKH-KOT-315",
+    "ownerName": "Dr. A. Francis Xavier",
+    "ownerNameTa": "டாக்டர் ஏ. பிரான்சிஸ் சேவியர்",
+    "doorNo": "19/3C",
+    "street": "Cape Road, Kottaram",
+    "panchayat": "Kottaram",
+    "panchayatTa": "கொட்டாரம்",
+    "block": "Agasteeswaram",
+    "ward": "Ward 4",
+    "registeredSqft": 900,
+    "actualSqft": 1800,
+    "registeredFloors": 1,
+    "actualFloors": 2,
+    "registeredType": "Residential",
+    "detectedType": "Commercial",
+    "currentTax": 3600,
+    "recalculatedTax": 21600,
+    "taxDue": 18000,
+    "penaltyArrears": 2700,
+    "totalDemandAmount": 20700,
+    "anomalyCategory": "Commercial Misclassification",
+    "anomalyType": "Clinic & Diagnostic Center",
+    "ocrText": "Kumari Diagnostic Lab & Pharmacy",
+    "ocrConfidence": 95,
+    "ocrDetections": [
+      {
+        "text": "KUMARI DIAGNOSTIC LAB & PHARMACY",
+        "confidence": 95,
+        "category": "Healthcare Commercial",
+        "bbox": { "x": 12, "y": 23, "width": 76, "height": 18 }
+      },
+      {
+        "text": "ECG • BLOOD TEST • X-RAY",
+        "confidence": 90,
+        "category": "Service Banner",
+        "bbox": { "x": 22, "y": 44, "width": 56, "height": 10 }
+      }
+    ],
+    "lat": 8.1114,
+    "lng": 77.5349,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.53474, 8.11131],
+          [77.53495, 8.11131],
+          [77.53495, 8.11149],
+          [77.53474, 8.11149],
+          [77.53474, 8.11131]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.53472, 8.11129],
+          [77.53511, 8.11129],
+          [77.53511, 8.11155],
+          [77.53472, 8.11155],
+          [77.53472, 8.11129]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-KOT-315.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-KOT-315.svg",
+    "streetViewImg": "/assets/street-KKH-KOT-315.svg",
+    "status": "Notice Approved",
+    "phone": "+91 94860 55118",
+    "detectedAt": "2026-12-01",
+    "aiConfidence": 95,
+    "notes": "First floor added with street-facing diagnostic lab & pharmacy signage."
+  },
+  {
+    "id": "KKH-MYL-501",
+    "ownerName": "P. Subramanian",
+    "ownerNameTa": "பி. சுப்பிரமணியன்",
+    "doorNo": "Unassigned (Plot 44)",
+    "street": "Stone Carving Lane, Mylaudy",
+    "panchayat": "Mylaudy",
+    "panchayatTa": "மைலாடி",
+    "block": "Agasteeswaram",
+    "ward": "Ward 6",
+    "registeredSqft": 0,
+    "actualSqft": 1150,
+    "registeredFloors": 0,
+    "actualFloors": 1,
+    "registeredType": "Residential",
+    "detectedType": "Industrial",
+    "currentTax": 0,
+    "recalculatedTax": 20700,
+    "taxDue": 20700,
+    "penaltyArrears": 3105,
+    "totalDemandAmount": 23805,
+    "anomalyCategory": "Unregistered Building",
+    "anomalyType": "Unrecorded Stone Workshop",
+    "ocrText": "Mylaudy Granite & Sculpture Works",
+    "ocrConfidence": 93,
+    "ocrDetections": [
+      {
+        "text": "MYLAUDY GRANITE & SCULPTURE WORKS",
+        "confidence": 93,
+        "category": "Light Industrial",
+        "bbox": { "x": 13, "y": 22, "width": 74, "height": 18 }
+      }
+    ],
+    "lat": 8.1392,
+    "lng": 77.5174,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.51735, 8.13916],
+          [77.51742, 8.13916],
+          [77.51742, 8.13922],
+          [77.51735, 8.13922],
+          [77.51735, 8.13916]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.51725, 8.13908],
+          [77.51761, 8.13908],
+          [77.51761, 8.13934],
+          [77.51725, 8.13934],
+          [77.51725, 8.13908]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-MYL-501.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-MYL-501.svg",
+    "streetViewImg": "/assets/street-KKH-MYL-501.svg",
+    "status": "Pending Approval",
+    "phone": "+91 99442 63019",
+    "detectedAt": "2026-12-03",
+    "aiConfidence": 95,
+    "notes": "Vacant agricultural plot in 2020 satellite imagery now contains a 1,150 sq. ft. metal-roofed granite workshop absent from tax register."
+  },
+  {
+    "id": "KKH-AGT-619",
+    "ownerName": "V. Muthulakshmi",
+    "ownerNameTa": "வி. முத்துலட்சுமி",
+    "doorNo": "31/7",
+    "street": "Vivekananda Puram Road, Agasteeswaram",
+    "panchayat": "Agasteeswaram",
+    "panchayatTa": "அகஸ்தீஸ்வரம்",
+    "block": "Agasteeswaram",
+    "ward": "Ward 7",
+    "registeredSqft": 600,
+    "actualSqft": 1350,
+    "registeredFloors": 1,
+    "actualFloors": 2,
+    "registeredType": "Residential",
+    "detectedType": "Residential",
+    "currentTax": 2400,
+    "recalculatedTax": 5400,
+    "taxDue": 3000,
+    "penaltyArrears": 450,
+    "totalDemandAmount": 3450,
+    "anomalyCategory": "Floor Expansion",
+    "anomalyType": "First Floor & Side Porch Addition",
+    "ocrText": "Residential Premises (No Signage)",
+    "ocrConfidence": 87,
+    "ocrDetections": [
+      {
+        "text": "G+1 RESIDENTIAL EXTENSION",
+        "confidence": 87,
+        "category": "Residential Structure",
+        "bbox": { "x": 20, "y": 26, "width": 60, "height": 15 }
+      }
+    ],
+    "lat": 8.0956,
+    "lng": 77.5298,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.52966, 8.09552],
+          [77.52984, 8.09552],
+          [77.52984, 8.09567],
+          [77.52966, 8.09567],
+          [77.52966, 8.09552]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.52964, 8.09550],
+          [77.52997, 8.09550],
+          [77.52997, 8.09574],
+          [77.52964, 8.09574],
+          [77.52964, 8.09550]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-AGT-619.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-AGT-619.svg",
+    "streetViewImg": "/assets/street-KKH-AGT-619.svg",
+    "status": "Re-inspection Assigned",
+    "phone": "+91 96778 24190",
+    "detectedAt": "2026-12-01",
+    "aiConfidence": 91,
+    "notes": "Expanded side wing and upper floor detected via satellite roof segmentation."
+  },
+  {
+    "id": "KKH-THE-204",
+    "ownerName": "J. Maria Antony",
+    "ownerNameTa": "ஜே. மரிய அந்தோணி",
+    "doorNo": "Unassigned (Sy. 112/4)",
+    "street": "Sanctuary Link Road, Theroor",
+    "panchayat": "Theroor",
+    "panchayatTa": "தேரூர்",
+    "block": "Suchindram",
+    "ward": "Ward 2",
+    "registeredSqft": 0,
+    "actualSqft": 1250,
+    "registeredFloors": 0,
+    "actualFloors": 2,
+    "registeredType": "Residential",
+    "detectedType": "Commercial",
+    "currentTax": 0,
+    "recalculatedTax": 15000,
+    "taxDue": 15000,
+    "penaltyArrears": 2250,
+    "totalDemandAmount": 17250,
+    "anomalyCategory": "Unregistered Building",
+    "anomalyType": "Unregistered Lodge & Cafe",
+    "ocrText": "Theroor Eco Stay & Refreshments",
+    "ocrConfidence": 92,
+    "ocrDetections": [
+      {
+        "text": "THEROOR ECO STAY & REFRESHMENTS",
+        "confidence": 92,
+        "category": "Hospitality Commercial",
+        "bbox": { "x": 14, "y": 23, "width": 72, "height": 18 }
+      }
+    ],
+    "lat": 8.1818,
+    "lng": 77.4754,
+    "registeredPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.47534, 8.18176],
+          [77.47541, 8.18176],
+          [77.47541, 8.18182],
+          [77.47534, 8.18182],
+          [77.47534, 8.18176]
+        ]
+      ]
+    },
+    "actualPolygon": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [77.47524, 8.18168],
+          [77.47560, 8.18168],
+          [77.47560, 8.18192],
+          [77.47524, 8.18192],
+          [77.47524, 8.18168]
+        ]
+      ]
+    },
+    "satelliteImg2020": "/assets/sat-2020-KKH-THE-204.svg",
+    "satelliteImg2026": "/assets/sat-2026-KKH-THE-204.svg",
+    "streetViewImg": "/assets/street-KKH-THE-204.svg",
+    "status": "Pending Approval",
+    "phone": "+91 97875 33912",
+    "detectedAt": "2026-12-03",
+    "aiConfidence": 94,
+    "notes": "Newly constructed 2-floor eco-lodge near bird sanctuary with zero entry in panchayat assessment ledger."
+  }
+]
